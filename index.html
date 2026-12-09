@@ -182,7 +182,7 @@
   <main class="container">
     <div class="card-box">
       <label class="field-label" for="tableInput">Nom de la chambre / Votre Nom <em>/ Room Name / Your Name</em> :</label>
-      <input type="text" id="tableInput" placeholder="Ex : Neige ou Marc / e.g. Neige or Marc" />
+      <input type="text" id="tableInput" placeholder="Ex : Chambre Neige ou Marc / e.g. Room Neige or Marc" />
     </div>
 
     <div class="section-title">Cochez vos boissons consommées <em>/ Check your choosen drinks </em></div>
@@ -256,7 +256,7 @@
         } else {
           const qty = state.quantities[cat.id] || 0;
           rightBadgeHtml = `
-            <div class="price-badge">CHF ${cat.price.toFixed(2)}<small>Prix moyen / Average price</small></div>
+            <div class="price-badge">CHF ${cat.price.toFixed(2)}<small>Prix TTC / Incl. VAT price</small></div>
             <div class="qty-controls direct-qty" onclick="event.stopPropagation()">
               <button type="button" class="qty-btn" onclick="changeQty('${cat.id}', -1)">−</button>
               <span class="qty-val">${qty}</span>
