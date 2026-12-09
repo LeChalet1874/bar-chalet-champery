@@ -229,9 +229,9 @@
           { id: "biere_bouteille", nameFr: "Bière bouteille (33 cl)", nameEn: "Bottled beer (33 cl)", price: 5.50 }
         ]
       },
-      { id: "spiritueux", icon: "🥃", nameFr: "Spiritueux & Apéritifs", nameEn: "Spirits & Aperitifs", descFr: "Prix moyen", descEn: "Average price", hasSub: false, price: 10.00 },
-      { id: "softs", icon: "🥤", nameFr: "Softs & Eaux", nameEn: "Soft Drinks & Water", descFr: "Prix moyen", descEn: "Average price", hasSub: false, price: 4.50 },
-      { id: "cafeterie", icon: "☕", nameFr: "Caféterie & Boissons chaudes", nameEn: "Coffee & Hot Drinks", descFr: "Prix moyen", descEn: "Average price", hasSub: false, price: 4.20 }
+      { id: "spiritueux", icon: "🥃", nameFr: "Spiritueux & Apéritifs", nameEn: "Spirits & Aperitifs", descFr: "Prix TTC", descEn: "Incl.VAT", hasSub: false, price: 10.00 },
+      { id: "softs", icon: "🥤", nameFr: "Softs & Eaux", nameEn: "Soft Drinks & Water", descFr: "Prix TTC", descEn: "Incl.VAT", hasSub: false, price: 4.50 },
+      { id: "cafeterie", icon: "☕", nameFr: "Caféterie & Boissons chaudes", nameEn: "Coffee & Hot Drinks", descFr: "Prix TTC", descEn: "Incl.VAT", hasSub: false, price: 4.20 }
     ];
     const state = { openCats: {}, quantities: {} };
     const checkIconSvg = '<svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>';
@@ -380,7 +380,7 @@
       ];
       items.forEach(i => lines.push(`• ${i.qty}x ${i.labelFr} (${i.labelEn}) — CHF ${i.subtotal.toFixed(2)}`));
       lines.push("");
-      lines.push(`💰 *Total estimé / Estimated total : CHF ${totalAmount.toFixed(2)}*`);
+      lines.push(`💰 *Total TTC / Incl.VAT total : CHF ${totalAmount.toFixed(2)}*`);
       if (noteVal) lines.push(`📝 *Remarque / Note :* ${noteVal}`);
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank");
     }
